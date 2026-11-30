@@ -1,0 +1,8 @@
+
+services:
+  cinematch:
+    build: .
+    container_name: cinematch-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
